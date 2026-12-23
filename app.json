@@ -1,0 +1,19 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/results/results",
+    "pages/detail/detail",
+    "pages/favorites/favorites",
+    "pages/about/about"
+  ],
+  "window": {
+    "navigationBarTitleText": "改名吧",
+    "navigationBarBackgroundColor": "#F5EFE4",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#F5EFE4",
+    "backgroundTextStyle": "dark"
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json",
+  "lazyCodeLoading": "requiredComponents"
+}

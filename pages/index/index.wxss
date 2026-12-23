@@ -1,0 +1,309 @@
+.hero {
+  padding: 8rpx 8rpx 44rpx;
+}
+
+.brand-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 64rpx;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+}
+
+.seal {
+  width: 62rpx;
+  height: 62rpx;
+  margin-right: 18rpx;
+  border-radius: 18rpx;
+  background: #B84830;
+  color: #FFF8EE;
+  font-family: "Songti SC", "STSong", serif;
+  font-size: 36rpx;
+  font-weight: 700;
+  line-height: 62rpx;
+  text-align: center;
+  box-shadow: 0 10rpx 22rpx rgba(184, 72, 48, 0.22);
+}
+
+.brand-text {
+  color: #82877C;
+  font-size: 20rpx;
+  font-weight: 700;
+  letter-spacing: 4rpx;
+}
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+}
+
+.pill-btn {
+  height: 80rpx;
+  padding: 0 26rpx;
+  margin-right: 14rpx;
+  border: 1rpx solid #E4DDD0;
+  border-radius: 999rpx;
+  background: #FFFDF8;
+  color: #4B4F46;
+  font-size: 24rpx;
+  line-height: 80rpx;
+}
+
+.info-btn {
+  width: 80rpx;
+  height: 80rpx;
+  border: 1rpx solid #E4DDD0;
+  border-radius: 50%;
+  background: #FFFDF8;
+  color: #4B4F46;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 34rpx;
+  font-style: italic;
+  line-height: 78rpx;
+  text-align: center;
+}
+
+.hero-title {
+  color: #20241F;
+  font-family: "Songti SC", "STSong", "Noto Serif CJK SC", serif;
+  font-size: 72rpx;
+  font-weight: 700;
+  line-height: 1.22;
+  letter-spacing: -1rpx;
+}
+
+.hero-title.seal-text {
+  color: #B84830;
+}
+
+.hero-sub {
+  display: block;
+  max-width: 620rpx;
+  margin-top: 28rpx;
+  color: #82877C;
+  font-size: 28rpx;
+  line-height: 1.75;
+}
+
+.mode-switch {
+  display: flex;
+  padding: 8rpx;
+  margin-bottom: 28rpx;
+  border: 1rpx solid #E4DDD0;
+  border-radius: 36rpx;
+  background: #F2EADC;
+}
+
+.mode-item {
+  flex: 1;
+  height: 88rpx;
+  border-radius: 28rpx;
+  color: #82877C;
+  font-size: 28rpx;
+  font-weight: 500;
+  line-height: 88rpx;
+  text-align: center;
+}
+
+.mode-item.on {
+  background: #20241F;
+  color: #F5EFE4;
+  font-weight: 700;
+  box-shadow: 0 8rpx 22rpx rgba(34, 36, 29, 0.12);
+}
+
+.form-card {
+  padding: 36rpx 30rpx;
+  border-radius: 52rpx;
+}
+
+.form-head {
+  display: flex;
+  align-items: baseline;
+  margin-bottom: 34rpx;
+}
+
+.form-title {
+  color: #20241F;
+  font-family: "Songti SC", "STSong", serif;
+  font-size: 40rpx;
+  font-weight: 700;
+}
+
+.form-hint {
+  margin-left: auto;
+  color: #82877C;
+  font-size: 22rpx;
+  white-space: nowrap;
+}
+
+.row.two {
+  display: flex;
+  align-items: flex-start;
+}
+
+.row.two .field {
+  flex: 1;
+}
+
+.row.two .field:first-child {
+  margin-right: 24rpx;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 30rpx;
+}
+
+.label {
+  margin-bottom: 14rpx;
+  color: #82877C;
+  font-size: 24rpx;
+  font-weight: 600;
+  letter-spacing: 0.5rpx;
+}
+
+.input {
+  width: 100%;
+  height: 94rpx;
+  padding: 0 26rpx;
+  border: 1rpx solid #E4DDD0;
+  border-radius: 28rpx;
+  background: #FBF7EF;
+  color: #20241F;
+  font-size: 32rpx;
+  line-height: 94rpx;
+}
+
+.input:focus {
+  border-color: #B88A4A;
+}
+
+.hint {
+  margin-top: 10rpx;
+  color: #82877C;
+  font-size: 20rpx;
+  line-height: 1.5;
+}
+
+.segmented {
+  display: flex;
+  height: 94rpx;
+  padding: 6rpx;
+  border: 1rpx solid #E4DDD0;
+  border-radius: 28rpx;
+  background: #F2EADC;
+}
+
+.seg {
+  flex: 1;
+  border-radius: 22rpx;
+  color: #82877C;
+  font-size: 26rpx;
+  line-height: 82rpx;
+  text-align: center;
+}
+
+.seg.on {
+  background: #FFFDF8;
+  color: #20241F;
+  font-weight: 700;
+  box-shadow: 0 2rpx 10rpx rgba(40, 40, 30, 0.10);
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  margin-bottom: -16rpx;
+}
+
+.chip {
+  height: 88rpx;
+  padding: 0 30rpx;
+  margin: 0 16rpx 16rpx 0;
+  border: 1rpx solid #E4DDD0;
+  border-radius: 999rpx;
+  background: #F2EADC;
+  color: #4B4F46;
+  font-size: 26rpx;
+  line-height: 86rpx;
+}
+
+.chip.on {
+  border-color: #20241F;
+  background: #20241F;
+  color: #F5EFE4;
+  font-weight: 600;
+}
+
+.usage-card {
+  display: flex;
+  align-items: center;
+  padding: 20rpx;
+  margin-bottom: 30rpx;
+  border: 1rpx solid #E4DDD0;
+  border-radius: 32rpx;
+  background: #F2EADC;
+}
+
+.usage-icon {
+  flex: none;
+  width: 58rpx;
+  height: 58rpx;
+  border-radius: 50%;
+  background: #B88A4A;
+  color: #FFF8EE;
+  font-family: "Songti SC", "STSong", serif;
+  font-size: 24rpx;
+  font-weight: 700;
+  line-height: 58rpx;
+  text-align: center;
+}
+
+.usage-body {
+  flex: 1;
+  min-width: 0;
+  margin-left: 16rpx;
+}
+
+.usage-title {
+  display: block;
+  color: #20241F;
+  font-size: 24rpx;
+  font-weight: 700;
+}
+
+.usage-sub {
+  display: block;
+  margin-top: 4rpx;
+  color: #82877C;
+  font-size: 20rpx;
+  line-height: 1.5;
+}
+
+.usage-btn {
+  flex: none;
+  height: 80rpx;
+  padding: 0 22rpx;
+  margin-left: 12rpx;
+  border-radius: 999rpx;
+  background: #B84830;
+  color: #FFF8EE;
+  font-size: 22rpx;
+  font-weight: 700;
+  line-height: 80rpx;
+  white-space: nowrap;
+}
+
+.form-note {
+  display: block;
+  margin-top: 20rpx;
+  color: #82877C;
+  font-size: 22rpx;
+  text-align: center;
+}

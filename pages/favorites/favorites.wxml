@@ -1,0 +1,28 @@
+<view class="page favorites-page">
+  <view wx:if="{{items.length === 0}}" class="empty">
+    <view class="empty-seal">名</view>
+    <text class="empty-title">还没有收藏的名字</text>
+    <text class="empty-sub">在候选名卡片上点一下星标，喜欢的名字就会留在这里。</text>
+  </view>
+
+  <view wx:else class="fav-list">
+    <view class="fav-card" wx:for="{{items}}" wx:key="n">
+      <view class="fav-body" data-index="{{index}}" bindtap="onOpen">
+        <view class="name-row">
+          <text class="name serif">{{item.score.full}}</text>
+          <text class="grade">{{item.score.grade}}</text>
+        </view>
+        <text class="pinyin">{{item.score.pinyin}}</text>
+        <view class="tag-row">
+          <text wx:for="{{item.score.tags}}" wx:for-item="tag" wx:key="*this" class="tag">{{tag}}</text>
+        </view>
+        <text class="meaning">{{item.score.meaning}}</text>
+        <text class="reason">收藏于 {{item.dateText}}</text>
+      </view>
+      <view class="fav-side">
+        <view class="star-btn on" data-index="{{index}}" catchtap="onRemove">★</view>
+        <view class="score-ring">{{item.score.total}}</view>
+      </view>
+    </view>
+  </view>
+</view>

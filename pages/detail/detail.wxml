@@ -1,0 +1,72 @@
+<view wx:if="{{score}}" class="page detail-page">
+  <view class="detail-hero">
+    <text class="eyebrow">名字详解</text>
+    <text class="detail-name serif">{{score.full}}</text>
+    <text class="detail-pinyin">{{score.pinyin}}</text>
+    <view class="tag-row center">
+      <text wx:for="{{score.tags}}" wx:for-item="tag" wx:key="*this" class="tag">{{tag}}</text>
+    </view>
+    <text class="detail-reason">{{score.reason}}</text>
+    <view class="save-btn {{saved ? 'on' : ''}}" bindtap="onToggleSave">{{saved ? '★ 已收藏' : '☆ 收藏'}}</view>
+  </view>
+
+  <view class="detail-card">
+    <view class="section-title">
+      <text class="section-no">01</text>
+      <text>名字寓意</text>
+    </view>
+    <text class="prose">{{score.meaning}}</text>
+  </view>
+
+  <view class="detail-card">
+    <view class="section-title">
+      <text class="section-no">02</text>
+      <text>用字解析</text>
+    </view>
+    <view class="char-row">
+      <view class="char-card" wx:for="{{score.chars}}" wx:key="c">
+        <text class="char-big serif">{{item.c}}</text>
+        <text class="char-meta">{{item.p}} · {{item.s}}画</text>
+        <text class="char-meaning">{{item.m}}</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="detail-card">
+    <view class="section-title">
+      <text class="section-no">03</text>
+      <text>音律</text>
+    </view>
+    <view class="info-line">
+      <text class="info-label">声调</text>
+      <text class="info-value">{{score.tune.line}}</text>
+    </view>
+    <view class="info-line">
+      <text class="info-label">音律评价</text>
+      <text class="info-value">{{score.tune.distinct >= 2 ? '起伏自然，朗朗上口' : '声调平稳，温和舒缓'}}</text>
+    </view>
+  </view>
+
+  <view class="detail-card">
+    <view class="section-title">
+      <text class="section-no">04</text>
+      <text>评分构成</text>
+      <text class="trailing">综合 {{score.total}} 分</text>
+    </view>
+    <view class="break-row" wx:for="{{score.breakdown}}" wx:key="label">
+      <text class="break-label">{{item.label}}</text>
+      <view class="break-track">
+        <view class="break-fill" style="width: {{item.percent}}%;"></view>
+      </view>
+      <text class="break-value">{{item.value}}/{{item.max}}</text>
+    </view>
+  </view>
+
+  <view wx:if="{{bannerEnabled}}" class="ad-wrap">
+    <ad unit-id="{{adConfig.banner}}" ad-type="banner" ad-theme="white"></ad>
+  </view>
+
+  <view class="footer-note">
+    <text>名字文化参考，请结合个人喜好与方言读音选择。</text>
+  </view>
+</view>

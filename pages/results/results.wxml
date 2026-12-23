@@ -1,0 +1,84 @@
+<view class="page results-page">
+  <view class="topbar">
+    <view class="topbar-title">
+      <text class="eyebrow">{{profile.mode === 'adult' ? '改名结果' : '起名结果'}}</text>
+      <text class="topbar-h2">为 {{profile.surname}} {{who}} 推荐</text>
+    </view>
+    <view class="pill-btn" bindtap="onFavorites">收藏 {{favoriteCount}}</view>
+  </view>
+
+  <view class="meta-row">
+    <text class="meta-pill">剩余 {{remaining}} 次</text>
+    <text class="meta-text">共 {{total}} 个候选 · 第 {{batch + 1}} 批</text>
+  </view>
+
+  <view class="insight-card">
+    <view class="insight-head">
+      <view class="insight-copy">
+        <text class="insight-kicker">NAME INSIGHT</text>
+        <text class="insight-title">{{summary.headline}}</text>
+        <text class="insight-sub">从字义、音律和独特度综合挑选</text>
+      </view>
+      <view class="insight-badge">
+        <text class="badge-num">{{list.length}}</text>
+        <text class="badge-label">本次推荐</text>
+      </view>
+    </view>
+    <view class="insight-bars">
+      <view class="insight-row">
+        <text class="insight-label">字义</text>
+        <view class="insight-track"><view class="insight-fill gold" style="width: {{summary.meaning}}%;"></view></view>
+        <text class="insight-value">{{summary.meaning}}%</text>
+      </view>
+      <view class="insight-row">
+        <text class="insight-label">音律</text>
+        <view class="insight-track"><view class="insight-fill red" style="width: {{summary.sound}}%;"></view></view>
+        <text class="insight-value">{{summary.sound}}%</text>
+      </view>
+      <view class="insight-row">
+        <text class="insight-label">独特</text>
+        <view class="insight-track"><view class="insight-fill jade" style="width: {{summary.unique}}%;"></view></view>
+        <text class="insight-value">{{summary.unique}}%</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="list-head">
+    <view>
+      <text class="eyebrow">候选名字</text>
+      <text class="list-title">{{batch === 0 ? '综合优选' : '第 ' + (batch + 1) + ' 批'}}</text>
+    </view>
+    <text class="list-count">共 {{total}} 个</text>
+  </view>
+
+  <view class="name-list">
+    <view class="name-card" wx:for="{{list}}" wx:key="full">
+      <view class="name-body" data-index="{{index}}" bindtap="onOpenDetail">
+        <view class="name-row">
+          <text class="rank">{{item.rankText}}</text>
+          <text class="name serif">{{item.full}}</text>
+          <text class="grade">{{item.grade}}</text>
+        </view>
+        <text class="pinyin">{{item.pinyin}}</text>
+        <view class="tag-row">
+          <text wx:for="{{item.tags}}" wx:for-item="tag" wx:key="*this" class="tag">{{tag}}</text>
+        </view>
+        <text class="meaning">{{item.meaning}}</text>
+        <text class="reason">{{item.reason}}</text>
+      </view>
+      <view class="name-side">
+        <view class="star-btn {{item.saved ? 'on' : ''}}" data-index="{{index}}" catchtap="onToggleSave">{{item.saved ? '★' : '☆'}}</view>
+        <view class="score-ring"><text>{{item.total}}</text></view>
+      </view>
+    </view>
+  </view>
+
+  <view wx:if="{{bannerEnabled}}" class="ad-wrap">
+    <ad unit-id="{{adConfig.banner}}" ad-type="banner" ad-theme="white"></ad>
+  </view>
+
+  <view class="result-actions">
+    <button class="btn-ghost" bindtap="onNext">换一批 →</button>
+    <view class="link-btn" bindtap="onEdit">修改信息，重新起名</view>
+  </view>
+</view>

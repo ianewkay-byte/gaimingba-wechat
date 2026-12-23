@@ -1,0 +1,90 @@
+<view class="page">
+  <view class="hero">
+    <view class="brand-row">
+      <view class="brand">
+        <view class="seal">名</view>
+        <text class="brand-text">MING STUDIO</text>
+      </view>
+      <view class="hero-actions">
+        <view class="pill-btn" bindtap="onFavorites">收藏 {{favoriteCount}}</view>
+        <view class="info-btn" bindtap="onAbout">i</view>
+      </view>
+    </view>
+
+    <view class="hero-title">{{mode === 'baby' ? '为新生，' : '换一个名字，'}}</view>
+    <view class="hero-title seal-text">{{mode === 'baby' ? '取一个好名字。' : '换一种气韵。'}}</view>
+    <view class="hero-sub">从字义、音律与经典出处里，挑选一个更合适的名字。</view>
+  </view>
+
+  <view class="mode-switch">
+    <view class="mode-item {{mode === 'baby' ? 'on' : ''}}" data-mode="baby" bindtap="onMode">新生儿起名</view>
+    <view class="mode-item {{mode === 'adult' ? 'on' : ''}}" data-mode="adult" bindtap="onMode">成人改名</view>
+  </view>
+
+  <view class="card form-card">
+    <view class="form-head">
+      <text class="section-no">01</text>
+      <text class="form-title">{{mode === 'baby' ? '宝宝的信息' : '你的信息'}}</text>
+      <text class="form-hint">用于候选筛选</text>
+    </view>
+
+    <view class="row two">
+      <view class="field">
+        <text class="label">{{mode === 'baby' ? '宝宝姓氏' : '姓氏'}}</text>
+        <input class="input" value="{{surname}}" maxlength="2" placeholder="如：林" bindinput="onSurname" />
+      </view>
+      <view class="field">
+        <text class="label">性别</text>
+        <view class="segmented">
+          <view class="seg {{gender === 'm' ? 'on' : ''}}" data-gender="m" bindtap="setGender">男</view>
+          <view class="seg {{gender === 'f' ? 'on' : ''}}" data-gender="f" bindtap="setGender">女</view>
+          <view class="seg {{gender === 'n' ? 'on' : ''}}" data-gender="n" bindtap="setGender">中性</view>
+        </view>
+      </view>
+    </view>
+
+    <view wx:if="{{mode === 'adult'}}" class="field">
+      <text class="label">现用名（选填，不含姓）</text>
+      <input class="input" value="{{currentName}}" maxlength="2" placeholder="如：小明" bindinput="onCurrentName" />
+      <text class="hint">有相同用字时，候选名会优先考虑“承旧名一字”。</text>
+    </view>
+
+    <view class="field">
+      <text class="label">名字气质</text>
+      <view class="chips">
+        <view
+          wx:for="{{styleOptions}}"
+          wx:key="name"
+          class="chip {{item.active ? 'on' : ''}}"
+          data-name="{{item.name}}"
+          bindtap="toggleStyle"
+        >{{item.name}}</view>
+      </view>
+    </view>
+
+    <view class="field">
+      <text class="label">避讳字（选填）</text>
+      <input class="input" value="{{banned}}" maxlength="4" placeholder="如：长辈名字中的字" bindinput="onBanned" />
+    </view>
+
+    <view class="usage-card">
+      <view class="usage-icon">{{remaining > 0 ? '礼' : '播'}}</view>
+      <view class="usage-body">
+        <text class="usage-title">{{remaining > 0 ? '免费体验' : '免费次数已用完'}}</text>
+        <text class="usage-sub">{{usageSub}}</text>
+      </view>
+      <view wx:if="{{showReward}}" class="usage-btn" bindtap="onReward">看广告 +{{rewardBonus}}</view>
+    </view>
+
+    <button class="btn-primary" bindtap="onSubmit">
+      <text>{{mode === 'baby' ? '开始起名' : '开始改名'}}</text>
+      <text class="btn-arrow">→</text>
+    </button>
+    <text class="form-note">生成 12 个候选名 · 按字义、音律、独特度综合排序</text>
+  </view>
+
+  <view class="footer-note">
+    <text class="brand">改名吧</text>
+    <text>名字文化参考，请结合个人喜好与方言读音选择。</text>
+  </view>
+</view>

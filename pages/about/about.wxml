@@ -1,0 +1,64 @@
+<view class="page about-page">
+  <view class="about-hero">
+    <view class="about-seal">名</view>
+    <text class="about-title serif">改名吧</text>
+    <text class="about-studio">MING STUDIO</text>
+    <text class="about-tagline">A naming companion for new beginnings.</text>
+  </view>
+
+  <view class="developer-card">
+    <view class="dev-kicker-row">
+      <text class="dev-kicker">DESIGNED &amp; DEVELOPED BY</text>
+      <text class="dev-spark">✦</text>
+    </view>
+    <text class="dev-name serif">iamnewkay</text>
+    <text class="dev-role">Founder &amp; Developer · MING STUDIO</text>
+    <view class="dev-line"></view>
+    <text class="dev-note">Designing quiet software for meaningful moments.</text>
+    <view class="dev-pills">
+      <text class="dev-pill">WeChat</text>
+      <text class="dev-pill">Mini Program</text>
+      <text class="dev-pill">Independent</text>
+    </view>
+  </view>
+
+  <view class="quote-card">
+    <text class="quote-kicker">A NAME IS A GIFT</text>
+    <text class="quote-mark serif">“</text>
+    <text class="quote-text serif">A name is the first gift we give to a new life — and sometimes, the second chance we give ourselves.</text>
+    <text class="quote-by">— iamnewkay</text>
+  </view>
+
+  <view class="details-card">
+    <text class="quote-kicker">DETAILS</text>
+    <view class="detail-row">
+      <text class="detail-label">Version</text>
+      <text class="detail-value">{{version}}</text>
+    </view>
+    <view class="detail-divider"></view>
+    <view class="detail-row">
+      <text class="detail-label">Platform</text>
+      <text class="detail-value">WeChat Mini Program</text>
+    </view>
+    <view class="detail-divider"></view>
+    <view class="detail-row">
+      <text class="detail-label">Craft</text>
+      <text class="detail-value">Native WXML / WXSS</text>
+    </view>
+    <view class="detail-divider"></view>
+    <view class="detail-row action-row" bindtap="copySource">
+      <text class="detail-label">Source</text>
+      <text class="detail-value link-value">github.com/ianewkay-byte/gaimingba ↗</text>
+    </view>
+    <view class="detail-divider"></view>
+    <view class="detail-row action-row" bindtap="copyPrivacy">
+      <text class="detail-label">Privacy</text>
+      <text class="detail-value link-value">复制隐私政策地址 ↗</text>
+    </view>
+  </view>
+
+  <view class="about-footer">
+    <text class="copyright">© 2026 iamnewkay. All rights reserved.</text>
+    <text class="made serif">Made with care, in WeChat Mini Program.</text>
+  </view>
+</view>
