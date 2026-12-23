@@ -41,7 +41,7 @@ jobs:
           git checkout --orphan preview
           git rm -rf --cached .
           rm -rf node_modules private.key
-          git add preview.jpg
+          git add -f preview.jpg
           git commit -m "Update WeChat preview QR"
           git push --force origin HEAD:preview
 
