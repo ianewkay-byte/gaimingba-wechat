@@ -85,3 +85,9 @@ utils/config.js  免费次数、广告位 ID
 5. 如果微信后台开启了代码上传 IP 白名单，需要关闭，或把 GitHub Actions 的出口 IP 加进去；否则 `miniprogram-ci` 会报 IP 不在白名单。
 
 预览二维码有时效，重新跑一次工作流即可刷新。
+
+## 正式上传（提交审核前）
+
+Actions → `WeChat Upload` → `Run workflow`，填写版本号和版本描述。上传成功后，代码会出现在微信后台「版本管理 → 开发版本」。然后在微信后台点「提交审核」，审核通过后点「发布」。
+
+注意：提交审核前先确认 `utils/config.js` 里的广告配置。没有流量主时 `testMode` 可以先保持 `true` 做体验期；拿到流量主并填好广告位 ID 后，把 `testMode` 改成 `false`，再上传一个新版本提审。
