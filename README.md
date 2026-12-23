@@ -69,3 +69,19 @@ utils/config.js  免费次数、广告位 ID
 - 在微信公众平台上传代码、提交审核
 - 隐私政策地址：请把 `PRIVACY.md` 放到可访问的网页，或使用 GitHub 页面链接
 - 名称、简介、类目统一按“姓名文化/工具”填写
+
+## 手机扫码预览（GitHub Actions）
+
+仓库带 `WeChat Preview` 工作流，不需要在电脑上装微信开发者工具。
+
+1. 在微信公众平台「开发管理 → 开发设置 → 小程序代码上传」生成代码上传密钥。
+2. 在 GitHub 仓库 `Settings → Secrets and variables → Actions` 添加：
+   - `WECHAT_APPID`：小程序 AppID
+   - `WECHAT_PRIVATE_KEY`：代码上传密钥全文
+3. 打开 Actions → `WeChat Preview` → `Run workflow`。
+4. 工作流会把体验版二维码发布到 `preview` 分支，手机打开：
+   `https://raw.githubusercontent.com/ianewkay-byte/gaimingba-wechat/preview/preview.jpg`
+   用微信扫一扫或长按识别。
+5. 如果微信后台开启了代码上传 IP 白名单，需要关闭，或把 GitHub Actions 的出口 IP 加进去；否则 `miniprogram-ci` 会报 IP 不在白名单。
+
+预览二维码有时效，重新跑一次工作流即可刷新。

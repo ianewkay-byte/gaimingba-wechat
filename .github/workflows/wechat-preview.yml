@@ -1,0 +1,52 @@
+name: WeChat Preview
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Install miniprogram-ci
+        run: npm install --no-audit --no-fund miniprogram-ci@2.1.31
+
+      - name: Generate preview QR
+        env:
+          WECHAT_APPID: ${{ secrets.WECHAT_APPID }}
+          WECHAT_PRIVATE_KEY: ${{ secrets.WECHAT_PRIVATE_KEY }}
+        run: |
+          if [ -z "$WECHAT_APPID" ] || [ -z "$WECHAT_PRIVATE_KEY" ]; then
+            echo "Set WECHAT_APPID and WECHAT_PRIVATE_KEY in repository Actions secrets."
+            exit 1
+          fi
+          printf '%s' "$WECHAT_PRIVATE_KEY" > private.key
+          node scripts/wechat-preview.js
+          ls -lh preview.jpg
+
+      - name: Publish preview QR to preview branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan preview
+          git rm -rf --cached .
+          rm -rf node_modules private.key
+          git add preview.jpg
+          git commit -m "Update WeChat preview QR"
+          git push --force origin HEAD:preview
+
+      - name: Upload preview artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: wechat-preview
+          path: preview.jpg
