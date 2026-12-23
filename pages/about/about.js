@@ -2,7 +2,7 @@ const config = require('../../utils/config');
 
 Page({
   data: {
-    version: '1.0.1',
+    version: '1.0.2',
     githubUrl: config.githubUrl,
     privacyUrl: config.privacyUrl,
   },

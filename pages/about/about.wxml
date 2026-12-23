@@ -2,7 +2,6 @@
   <view class="about-hero">
     <view class="about-seal">名</view>
     <text class="about-title serif">改名吧</text>
-    <text class="about-studio">明工作室 · MING STUDIO</text>
     <text class="about-tagline">为每一个新的开始，取一个好名字。</text>
   </view>
 
@@ -12,7 +11,6 @@
       <text class="dev-spark">✦</text>
     </view>
     <text class="dev-name serif">iamnewkay</text>
-    <text class="dev-role">创始人 &amp; 开发者 · 明工作室 · MING STUDIO</text>
     <view class="dev-line"></view>
     <text class="dev-note">做安静、有用的软件，留一点诗意。</text>
     <view class="dev-pills">
