@@ -2,63 +2,63 @@
   <view class="about-hero">
     <view class="about-seal">名</view>
     <text class="about-title serif">改名吧</text>
-    <text class="about-studio">MING STUDIO</text>
-    <text class="about-tagline">A naming companion for new beginnings.</text>
+    <text class="about-studio">明工作室 · MING STUDIO</text>
+    <text class="about-tagline">为每一个新的开始，取一个好名字。</text>
   </view>
 
   <view class="developer-card">
     <view class="dev-kicker-row">
-      <text class="dev-kicker">DESIGNED &amp; DEVELOPED BY</text>
+      <text class="dev-kicker">设计与开发</text>
       <text class="dev-spark">✦</text>
     </view>
     <text class="dev-name serif">iamnewkay</text>
-    <text class="dev-role">Founder &amp; Developer · MING STUDIO</text>
+    <text class="dev-role">创始人 &amp; 开发者 · 明工作室 · MING STUDIO</text>
     <view class="dev-line"></view>
-    <text class="dev-note">Designing quiet software for meaningful moments.</text>
+    <text class="dev-note">做安静、有用的软件，留一点诗意。</text>
     <view class="dev-pills">
-      <text class="dev-pill">WeChat</text>
-      <text class="dev-pill">Mini Program</text>
-      <text class="dev-pill">Independent</text>
+      <text class="dev-pill">微信小程序</text>
+      <text class="dev-pill">原生开发</text>
+      <text class="dev-pill">独立开发</text>
     </view>
   </view>
 
   <view class="quote-card">
-    <text class="quote-kicker">A NAME IS A GIFT</text>
+    <text class="quote-kicker">名字是一份礼物</text>
     <text class="quote-mark serif">“</text>
-    <text class="quote-text serif">A name is the first gift we give to a new life — and sometimes, the second chance we give ourselves.</text>
-    <text class="quote-by">— iamnewkay</text>
+    <text class="quote-text serif">名字是送给新生命的第一份礼物，有时也是我们给自己的第二次机会。</text>
+    <text class="quote-by">—— iamnewkay</text>
   </view>
 
   <view class="details-card">
-    <text class="quote-kicker">DETAILS</text>
+    <text class="quote-kicker">详细信息</text>
     <view class="detail-row">
-      <text class="detail-label">Version</text>
+      <text class="detail-label">版本</text>
       <text class="detail-value">{{version}}</text>
     </view>
     <view class="detail-divider"></view>
     <view class="detail-row">
-      <text class="detail-label">Platform</text>
-      <text class="detail-value">WeChat Mini Program</text>
+      <text class="detail-label">平台</text>
+      <text class="detail-value">微信小程序</text>
     </view>
     <view class="detail-divider"></view>
     <view class="detail-row">
-      <text class="detail-label">Craft</text>
-      <text class="detail-value">Native WXML / WXSS</text>
+      <text class="detail-label">技术</text>
+      <text class="detail-value">原生 WXML / WXSS</text>
     </view>
     <view class="detail-divider"></view>
     <view class="detail-row action-row" bindtap="copySource">
-      <text class="detail-label">Source</text>
+      <text class="detail-label">源码</text>
       <text class="detail-value link-value">github.com/ianewkay-byte/gaimingba ↗</text>
     </view>
     <view class="detail-divider"></view>
     <view class="detail-row action-row" bindtap="copyPrivacy">
-      <text class="detail-label">Privacy</text>
+      <text class="detail-label">隐私政策</text>
       <text class="detail-value link-value">复制隐私政策地址 ↗</text>
     </view>
   </view>
 
   <view class="about-footer">
-    <text class="copyright">© 2026 iamnewkay. All rights reserved.</text>
-    <text class="made serif">Made with care, in WeChat Mini Program.</text>
+    <text class="copyright">© 2026 iamnewkay. 保留所有权利。</text>
+    <text class="made serif">Made with care, in 微信小程序.</text>
   </view>
 </view>

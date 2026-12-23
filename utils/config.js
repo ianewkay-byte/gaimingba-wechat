@@ -1,6 +1,6 @@
 module.exports = {
-  freeLimit: 10,
-  rewardBonus: 3,
+  freeLimit: 2,
+  rewardBonus: 1,
   interstitialEvery: 3,
   testMode: true,
   ad: {
