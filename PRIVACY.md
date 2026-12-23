@@ -1,8 +1,8 @@
-# 改名吧 · Privacy Policy
+# 搞个好名字吧 · Privacy Policy
 
 Last updated: December 23, 2026
 
-改名吧 (“the App”) is a local-first naming tool. We do not collect, transmit, sell, or share personal data.
+搞个好名字吧 (“the App”) is a local-first naming tool. We do not collect, transmit, sell, or share personal data.
 
 ## Data you enter
 

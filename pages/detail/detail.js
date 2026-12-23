@@ -48,12 +48,12 @@ Page({
   onShareAppMessage() {
     const score = this.data.score;
     return {
-      title: score ? `「${score.full}」——${score.reason}` : '改名吧 · 好名字从这里开始',
+      title: score ? `「${score.full}」——${score.reason}` : '搞个好名字吧 · 好名字从这里开始',
       path: '/pages/index/index',
     };
   },
 
   onShareTimeline() {
-    return { title: '改名吧 · 从字义与音律里挑一个好名字' };
+    return { title: '搞个好名字吧 · 从字义与音律里挑一个好名字' };
   },
 });

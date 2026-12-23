@@ -1,7 +1,7 @@
 <view class="page about-page">
   <view class="about-hero">
     <view class="about-seal">名</view>
-    <text class="about-title serif">改名吧</text>
+    <text class="about-title serif">搞个好名字吧</text>
     <text class="about-tagline">为每一个新的开始，取一个好名字。</text>
   </view>
 

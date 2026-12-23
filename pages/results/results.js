@@ -135,12 +135,12 @@ Page({
     const result = getApp().globalData.result;
     const first = result && result.list && result.list[0];
     return {
-      title: first ? `给姓${result.profile.surname}的宝宝，挑到「${first.full}」` : '改名吧 · 好名字从这里开始',
+      title: first ? `给姓${result.profile.surname}的宝宝，挑到「${first.full}」` : '搞个好名字吧 · 好名字从这里开始',
       path: '/pages/index/index',
     };
   },
 
   onShareTimeline() {
-    return { title: '改名吧 · 从字义与音律里挑一个好名字' };
+    return { title: '搞个好名字吧 · 从字义与音律里挑一个好名字' };
   },
 });

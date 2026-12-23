@@ -54,7 +54,7 @@ Page({
 
   onShareAppMessage() {
     return {
-      title: '改名吧 · 从字义与音律里挑一个好名字',
+      title: '搞个好名字吧 · 从字义与音律里挑一个好名字',
       path: '/pages/index/index',
     };
   },
